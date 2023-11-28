@@ -1,7 +1,7 @@
 
 **Meeting Agenda**
 
-Date/Location: 28-November-2023 at 21.00 in zoom meeting.
+Date/Location: 28-November-2023 at 21.00 in google meet.
 
 **Information Updates/Reminders**
 

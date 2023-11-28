@@ -5,7 +5,7 @@ Date/Location: 28-November-2023 at 21.00 in zoom meeting.
 
 **Information Updates/Reminders**
 
-=============================
+=============================  
 •	The next 6-8 weeks, we are going to work on a project.
 
 

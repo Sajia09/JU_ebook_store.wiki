@@ -11,7 +11,7 @@ By the end of this tutorial, the reader should have learned how to initialize JS
 ## Insight
 If you take a look at the function below, it is easy to tell what the function does as it speaks for itself.  
 From the function name to its parameters, we can tell that this function calculates the area of a rectangle by taking the length and width as parameters.    
-![Insight_1](https://github.com/Sajia09/JU_ebook_store/assets/50767962/b7683d1d-695a-4630-b818-dc88463a5754)
+![Insight_1](https://github.com/Sajia09/JU_ebook_store/assets/50767962/b7683d1d-695a-4630-b818-dc88463a5754)  
 If we change the function and parameter names, this function could mean something else. We can use the JSDocs documentation API to help us describe the function better than it speaks for itself.    
 You add a line of comment starting with an asterisk * before the function name to document it:    
 ![Insight_2](https://github.com/Sajia09/JU_ebook_store/assets/50767962/28251cb4-3fb7-43ce-b3f4-163611042099)

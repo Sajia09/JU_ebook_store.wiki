@@ -1,14 +1,14 @@
-#Documenting JavaScript Code with JSDocs
+# Documenting JavaScript Code with JSDocs
 JSDoc is a documentation generator for JavaScript. It allows you to add documentation comments to your code, which can then be used to generate API documentation. It extracts comments written in the JSDoc format from the source code and generates HTML or other output formats. JSDoc is similar to Javadoc and phpDocumentor.  
 
-##Why you need JSDocs
+## Why you need JSDocs
 As we all know, writing code documentation can be very tedious. Therefore, we need something to cut time. The main idea behind JSDocs is to generate documentation for functions, classes, and methods.  
 The benefit of using JSDocs for your code is how easy it is to export to HTML. Moreover, it integrates well with IDE’s and code editors such as VS Code which has an extension for it.  
 
-##Goal
+## Goal
 By the end of this tutorial, the reader should have learned how to initialize JSDocs in a JavaScript program and use it in a real-life programming scenario. We will write code snippets that are documented using JSDocs to demonstrate this concept.  
 
-##Insight
+## Insight
 If you take a look at the function below, it is easy to tell what the function does as it speaks for itself.  
 From the function name to its parameters, we can tell that this function calculates the area of a rectangle by taking the length and width as parameters.  
 ![Insight_1](https://github.com/Sajia09/JU_ebook_store/assets/50767962/b7683d1d-695a-4630-b818-dc88463a5754)
@@ -16,7 +16,7 @@ If we change the function and parameter names, this function could mean somethin
 You add a line of comment starting with an asterisk * before the function name to document it:  
 ![Insight_2](https://github.com/Sajia09/JU_ebook_store/assets/50767962/28251cb4-3fb7-43ce-b3f4-163611042099)
 
-##JSDocs Annotations
+## JSDocs Annotations
 Writing the function name alone is not enough. With JSDocs annotation, we can make things more interesting by documenting parameters as well.  
 For each parameter, we take note of its type and the description of what it does in the code. The syntax for a function parameter is shown below.  
 ![Annoutation](https://github.com/Sajia09/JU_ebook_store/assets/50767962/1bafcd9e-f626-4dbb-a349-2a1ff2e71cff)
@@ -24,7 +24,7 @@ For each parameter, we take note of its type and the description of what it does
 *Name: every parameter must have a name for referencing purposes in the code and when the function is called.
 *Description: an explanation of what the parameter is about.
 
-##Getting Started/ Installation
+## Getting Started/ Installation
 To get started with JSDoc, you will need to install the JSDoc package. Create a folder and name it.   
 Head over to your terminal and run the following commands.  
 ![Installation](https://github.com/Sajia09/JU_ebook_store/assets/50767962/77f20450-737c-4541-9384-f647077692d7)
@@ -32,7 +32,7 @@ We need a config file to use JSDocs. In the root folder of the application, crea
 ![Installation_2](https://github.com/Sajia09/JU_ebook_store/assets/50767962/e5269f7c-3e99-42dc-b843-c49e3868b8a8)
 In the root folder, create a new folder named source and add a new file named ```index.js``` inside it. Here is where we are going to write the code whose documentation is to be generated.  
 
-##Creating the Startup Script
+## Creating the Startup Script
 Add the snippets below in the Script Object in the ```package.json``` file: 
 ![Startup](https://github.com/Sajia09/JU_ebook_store/assets/50767962/4e7d82a8-9ad0-46f9-9d3f-56ef1514fd9d)
 Now run  the command.  
@@ -42,7 +42,7 @@ After which you’ll see a folder called documentation in your root folder. At t
 If you open your ```index.html``` file in the ```documentation``` folder, you should see the auto generated page where your documentation will go.  
 ![Startup_4](https://github.com/Sajia09/JU_ebook_store/assets/50767962/6b59ce9c-ae10-4063-bea9-30955183d9dd)
 
-##Basic Tags
+## Basic Tags
 JSDoc uses a variety of tags to document your code. The most basic tags are:
 *@name: This tag specifies the name of the item being documented.
 *@description: This tag provides a description of the item.
@@ -52,7 +52,7 @@ JSDoc uses a variety of tags to document your code. The most basic tags are:
 For example, the following code documents a function called add:  
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/1620ee71-aa60-49c2-9ab5-476a8e20daf3)
 
-##Advanced Tags
+## Advanced Tags
 JSDoc also supports a variety of advanced tags, such as:
 *@abstract: This tag indicates that an item is abstract and must be implemented by a subclass.
 *@access: This tag specifies the access level of an item (public, private, protected, or package-private).
@@ -94,7 +94,7 @@ JSDoc also supports a variety of advanced tags, such as:
 *@typedef: This tag declares a typedef.
 *@type: This tag specifies the type of.  
 
-##Documenting data types
+## Documenting data types
 JavaScript has various data types like strings, numbers, arrays, and objects. The snippets below show how to document each of them using JSDocs.  
 **Strings**
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/dac40b56-438b-4c7b-895b-0d608c08e2c4)
@@ -110,11 +110,11 @@ Now that we know how to create JSDocs annotations for types, we can document fun
 We describe what a function does, the parameters it takes, and what it returns.  
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/cac47140-33fa-475b-b2ec-e9c3c572aab8)
 
-##Creating Custom Types
+## Creating Custom Types
 Let us say we want to create a custom data type called programming language. We will define the custom type using the typedef keyword to specify the language object and the object name.  
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/2c35b4fe-2c7d-4900-a7ca-a45899463ccc)
 
-##Working with Classes
+## Working with Classes
 Now let’s look at how we document JavaScript classes using JSDocs.  
 A JavaScript class usually has a class name, data members, and methods that can be performed on it. The snippet below explains how to work with classes in JSDocs.  
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/e586cfff-fd2d-4133-b5d9-058410dfc215)
@@ -122,7 +122,7 @@ A JavaScript class usually has a class name, data members, and methods that can 
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/24bc3eb7-0a4a-4930-9e7d-cf32773386a4)
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/0e6aa915-f6a0-4eed-afc0-e6a3e1421585)
 
-##Looking into Modules
+## Looking into Modules
 Maybe you’re wondering how to work around having different documents and files in the same project. Well, here is where we’ll work that out.  
 You can bring modules in your documentation by importing them into the main ```index.js``` file in the source folder. For instance, we can create a module called functions, write our functions in it, and documented it.  
 Create a file named ```functions.js``` in the source folder and add the snippet below.    
@@ -132,12 +132,12 @@ Bring the functions module into ```index.js``` by adding the following line at t
 If you run the command ```npm run doc```, you will see the module functions documented as below:  
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/23d5a6f4-e703-4ea1-8d17-e5f10cd95520)
 
-##Tutorials
+## Tutorials
 Follow the below tutorial for more understanding.  
 [Link Text](https://youtu.be/YK-GurROGIg?si=OIZjg4IL1JaZxr3h)  
 Follow the below repo for more knowledge.  
 [Link Text](https://github.com/jsdoc/jsdoc)  
 
-##Conclusion  
+## Conclusion  
 In this tutorial, we have learned how to use JSDocs to document JavaScript code. We took a look into documenting basic data types, arrays, objects, function parameters, and classes.  
 This tutorial gives the topic a beginner-friendly approach with easy-to-understand snippets to enable you to get the maximum knowledge of the concept.  

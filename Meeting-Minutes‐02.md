@@ -22,8 +22,8 @@
      **4**.Usability
      **5**.License
      **6**.Security
-     **7**.Network requirements
-     **8**.Documentation
+     **7**.Safety
+     **8**.Quality
 * divided the SRS outlines among team-mates through discussion
 
 ## Actions

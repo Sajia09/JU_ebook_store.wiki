@@ -3,6 +3,7 @@
 
 Date/Location: 28-November-2023 at 21.00 in google meet.
 
+
 **Information Updates/Reminders**
 
 =============================  
@@ -10,6 +11,7 @@ Date/Location: 28-November-2023 at 21.00 in google meet.
 
 
 •	Everyone should be able to use git, github wiki’s, Trello, Slack.
+
 
 **Decisions Needed**
 

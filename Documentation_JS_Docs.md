@@ -54,55 +54,55 @@ For example, the following code documents a function called add:
 
 ## Advanced Tags
 JSDoc also supports a variety of advanced tags, such as:
-*@abstract: This tag indicates that an item is abstract and must be implemented by a subclass.
-*@access: This tag specifies the access level of an item (public, private, protected, or package-private).
-*@alias: This tag creates an alias for an item.
-*@async: This tag indicates that a function is asynchronous.
-*@augments: This tag indicates that an item inherits from another item.
-*@author: This tag specifies the author of an item.
-*@borrows: This tag indicates that an item borrows something from another item.
-*@class: This tag indicates that a function is a constructor.
-*@classdesc: This tag provides a description of a class.
-*@constant: This tag indicates that a variable is a constant.
-*@constructs: This tag specifies the constructor for a class.
-*@deprecated: This tag indicates that an item is deprecated and should not be used.
-*@enum: This tag declares an enum.
-*@event: This tag documents an event.
-*@example: This tag provides an example of how to use an item.
-*@extends: This tag indicates that an item inherits from another item.
-*@external: This tag indicates that an item is defined in an external library.
-*@file: This tag documents a file.
-*@global: This tag indicates that a variable is a global variable.
-*@ignore: This tag indicates that an item should be ignored by JSDoc.
-*@inherits: This tag indicates that an item inherits from another item.
-*@instance: This tag indicates that a member is an instance member.
-*@memberof: This tag specifies the class that an item belongs to.
-*@module: This tag documents a module.
-*@namespace: This tag documents a namespace.
-*@package: This tag specifies the package that an item belongs to.
-*@private: This tag indicates that an item is private.
-*@protected: This tag indicates that an item is protected.
-*@property: This tag documents a property.
-*@public: This tag indicates that an item is public.
-*@requires: This tag specifies the dependencies of an item.
-*@returns: This tag specifies the return type of a function.
-*@see: This tag provides a reference to another item.
-*@since: This tag specifies the version of the software in which an item was introduced.
-*@static: This tag indicates that a member is a static member.
-*@template: This tag declares a template.
-*@throws: This tag specifies the exceptions that a function can throw.
-*@typedef: This tag declares a typedef.
-*@type: This tag specifies the type of.  
+* @abstract: This tag indicates that an item is abstract and must be implemented by a subclass.
+* @access: This tag specifies the access level of an item (public, private, protected, or package-private).
+* @alias: This tag creates an alias for an item.
+* @async: This tag indicates that a function is asynchronous.
+* @augments: This tag indicates that an item inherits from another item.
+* @author: This tag specifies the author of an item.
+* @borrows: This tag indicates that an item borrows something from another item.
+* @class: This tag indicates that a function is a constructor.
+* @classdesc: This tag provides a description of a class.
+* @constant: This tag indicates that a variable is a constant.
+* @constructs: This tag specifies the constructor for a class.
+* @deprecated: This tag indicates that an item is deprecated and should not be used.
+* @enum: This tag declares an enum.
+* @event: This tag documents an event.
+* @example: This tag provides an example of how to use an item.
+* @extends: This tag indicates that an item inherits from another item.
+* @external: This tag indicates that an item is defined in an external library.
+* @file: This tag documents a file.
+* @global: This tag indicates that a variable is a global variable.
+* @ignore: This tag indicates that an item should be ignored by JSDoc.
+* @inherits: This tag indicates that an item inherits from another item.
+* @instance: This tag indicates that a member is an instance member.
+* @memberof: This tag specifies the class that an item belongs to.
+* @module: This tag documents a module.
+* @namespace: This tag documents a namespace.
+* @package: This tag specifies the package that an item belongs to.
+* @private: This tag indicates that an item is private.
+* @protected: This tag indicates that an item is protected.
+* @property: This tag documents a property.
+* @public: This tag indicates that an item is public.
+* @requires: This tag specifies the dependencies of an item.
+* @returns: This tag specifies the return type of a function.
+* @see: This tag provides a reference to another item.
+* @since: This tag specifies the version of the software in which an item was introduced.
+* @static: This tag indicates that a member is a static member.
+* @template: This tag declares a template.
+* @throws: This tag specifies the exceptions that a function can throw.
+* @typedef: This tag declares a typedef.
+* @type: This tag specifies the type of.  
 
 ## Documenting data types
 JavaScript has various data types like strings, numbers, arrays, and objects. The snippets below show how to document each of them using JSDocs.  
-**Strings**
+** Strings **
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/dac40b56-438b-4c7b-895b-0d608c08e2c4)
-**Number**
+** Number **
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/b826f15f-9f1d-4198-b0a8-178dd0bd23df)
-**Array**
+** Array **
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/c5c45282-c1ad-485e-bd02-2bfb4dc832d4)
-**Object**
+** Object **
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/dc615de9-b5be-4075-8ce1-ba9fb39c18ab)
 
 ##Documenting functions

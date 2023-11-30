@@ -20,9 +20,9 @@ You add a line of comment starting with an asterisk * before the function name t
 Writing the function name alone is not enough. With JSDocs annotation, we can make things more interesting by documenting parameters as well.  
 For each parameter, we take note of its type and the description of what it does in the code. The syntax for a function parameter is shown below.  
 ![Annoutation](https://github.com/Sajia09/JU_ebook_store/assets/50767962/1bafcd9e-f626-4dbb-a349-2a1ff2e71cff)
-*Type: parameter type may be a string, integer, array, floating-point, etc.
-*Name: every parameter must have a name for referencing purposes in the code and when the function is called.
-*Description: an explanation of what the parameter is about.
+* Type: parameter type may be a string, integer, array, floating-point, etc.
+* Name: every parameter must have a name for referencing purposes in the code and when the function is called.
+* Description: an explanation of what the parameter is about.
 
 ## Getting Started/ Installation
 To get started with JSDoc, you will need to install the JSDoc package. Create a folder and name it.   
@@ -44,11 +44,11 @@ If you open your ```index.html``` file in the ```documentation``` folder, you sh
 
 ## Basic Tags
 JSDoc uses a variety of tags to document your code. The most basic tags are:
-*@name: This tag specifies the name of the item being documented.
-*@description: This tag provides a description of the item.
-*@return: This tag specifies the return type of a function.
-*@param: This tag specifies the parameters of a function.
-*@type: This tag specifies the type of a variable or property.
+* @name: This tag specifies the name of the item being documented.
+* @description: This tag provides a description of the item.
+* @return: This tag specifies the return type of a function.
+* @param: This tag specifies the parameters of a function.
+* @type: This tag specifies the type of a variable or property.
 For example, the following code documents a function called add:  
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/1620ee71-aa60-49c2-9ab5-476a8e20daf3)
 

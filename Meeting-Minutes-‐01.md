@@ -17,6 +17,6 @@
 ## Action Items
 | Action          | Allocated Team Member(s) | Deadline  |
 | --------------- | ------------------------ | --------- |
-| Action-1 (SJ)   | SJ                       | 30/11/2023|
-| Action-2 (FR)   | FR                       | 30/11/2023|
+| Action-1 (SJ)   | SJ,TA                    | 30/11/2023|
+| Action-2 (FR)   | FR,AT                    | 30/11/2023|
 

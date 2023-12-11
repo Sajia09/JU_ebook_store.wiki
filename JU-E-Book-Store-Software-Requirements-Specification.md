@@ -145,7 +145,7 @@ The e-book shop software is made to work in several contexts so that users may b
 
 ### User Profile Management
 
-**As a user, one can update my user profile info.**
+**As a user, I can update my user profile info.**
 
 **Success Criteria:**
 - Users can successfully update and save changes to their profile information.
@@ -303,7 +303,7 @@ Users should be able to:
 - Check the FAQ section for speedy solutions to common questions.
 - Chat in real-time with support for immediate help.
 - Email anytime with questions or concerns.
-- Learn through step-by-step in-app tutorials.
+- Learn through step-by-step in-software tutorials.
 - Find contact info for support, including email and phone numbers.
 - Understand and fix issues with clear error messages and guidance.
 - Ensure easy platform use for everyone, including those with disabilities.

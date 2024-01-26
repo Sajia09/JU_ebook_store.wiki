@@ -24,6 +24,7 @@ Decisions Needed
 
 General Items
 =============
+
 •	Need a strategy for managing defective test results.
 
 •	Any issues or recommendations from other team members.

@@ -2,13 +2,11 @@ Meeting Agenda
 Date/Location: 26 January 2024 at 9 pm in a Zoom meeting.
 
 Information Updates/Reminders
-
 =============================
 
 • The next 1 month, we will work on a project.
 
 Decisions Needed
-
 ================
 
 •	Decide on the test automation tools in full.
@@ -23,7 +21,6 @@ Decisions Needed
 
 
 General Items
-
 =============
 
 •	Need a strategy for managing defective test results.

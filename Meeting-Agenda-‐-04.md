@@ -1,4 +1,4 @@
-# Meeting Agenda - 04
+
 **Date/Location:** 2-February-2019 at 9:30 pm in Google Meet
 
 ## Information Updates/Reminders 

@@ -51,6 +51,7 @@ As a user of the JU Ebook Store, buyers want to search for books easily within t
 * 	Code is reviewed by another team member.
 * 	Code is integrated into the branch of individual team member on GitHub.
 * 	Functionality is demonstrated and meets acceptance criteria.
+*       TDD is prepared after the above tasks are done.
 ### Sprint Review and Retrospective
 * •	Sprint Review meeting will be held on 14th February to demonstrate completed functionalities.
 * •	Sprint Retrospective meeting will be held on 15th February to discuss what went well, what could be improved, and any changes to be made for the next sprint with the supervisor.

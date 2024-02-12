@@ -149,16 +149,14 @@ The e-book shop software is made to work in several contexts so that users may b
 
 **Success Criteria:**
 - Users can successfully update and save changes to their profile information.
+- Can update age, address & phone no.
 - Profile picture changes are reflected on the user's account.
 - Password changes are secure and reflected in the login process.
 - Email updates result in successful communication through the new email address.
-- Notification preferences are successfully updated.
 - Payment information is accurately added or edited.
-- Social media links are successfully connected or disconnected.
-- Privacy preferences are applied as per the user's selection.
 
 **Failure Scenarios:**
-- If no match is found during the update process, display a user-friendly message: "No match found."
+- If no match is found during the update process, display a user-friendly message: "User Not updated."
 - If there is no internet connection, show a clear and informative message indicating the issue.
 - If the page fails to load during the update, provide an error message explaining the problem and possible solutions.
 

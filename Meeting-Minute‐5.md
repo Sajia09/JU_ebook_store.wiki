@@ -6,7 +6,7 @@
 **End Time:** 10:20 pm
 
 ## Decisions
-* Create personal progress file.
+* To complete the sprint 1-related required documentation.
 ## Actions
 1. Create Test-Driven Development (TDD).
 2. Prepare readme file.

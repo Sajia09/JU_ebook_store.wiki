@@ -67,7 +67,7 @@
 ```npx jest wishlistController.test.js```  
 ![image](https://github.com/Sajia09/JU_ebook_store/assets/50767962/3a95b2f2-e4ba-4059-a501-d89112febacd)  
 
-6. Conclusion   
+7. Conclusion  
 To get the final test report hit the command:  ```npm i jest-html-reporter``` 
  
 Here is our final unit testing report    

@@ -12,3 +12,7 @@
 - Setup the project.
 - Implemented Login & searchBook Functionality.
 - Unit testing for searchBook.
+```
+**Stop Doing:**
+```plaintext
+- Purchase Book functionality (database and other errors).

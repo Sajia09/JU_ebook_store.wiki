@@ -1,4 +1,4 @@
-
+## Retrospective: Sprint 1
 
 **Team Members:**
 - Sajia Bintea Jahangir (SJ)
@@ -6,15 +6,9 @@
 - Fariha Rahman (FR)
 - Atia Rahman Orthi (AT)
 
-**SJ:**
+### SJ:
 **Start Doing:**
+```plaintext
 - Setup the project.
 - Implemented Login & searchBook Functionality.
 - Unit testing for searchBook.
-
-**Stop Doing:**
-- Purchase Book functionality [database and other errors].
-
-**Continue Doing:**
-- Documentation generation.
-- Purchase Book implementation.

@@ -16,7 +16,7 @@
 **Stop Doing:**
 ```plaintext
 - Purchase Book functionality (database and other errors).
-
+```
 **Comtinue Doing:**
 ```plaintext
 - Documentation generation.

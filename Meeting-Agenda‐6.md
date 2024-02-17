@@ -1,5 +1,5 @@
 Meeting Agenda 
-Date/Location: 17 February 2024 at 9pm in a Zoom meeting.
+Date/Location: 18 February 2024 at 9pm in a Zoom meeting.
 
 Information Updates/Reminders
 =============================

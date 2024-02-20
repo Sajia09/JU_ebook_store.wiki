@@ -19,7 +19,7 @@ Daily
 - Created Order Model .
 - No problems encountered till now.
 
-### 1. Tanzila Akter (TA)
+### 2. Tanzila Akter (TA)
 - Pulled from development branch.
 - Created payment model .
 - No problems encountered till now.

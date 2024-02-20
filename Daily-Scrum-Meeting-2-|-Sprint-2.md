@@ -1,0 +1,22 @@
+# Date/Location: 20th February 2024, JU CSE dept
+
+## Frequency
+Daily
+
+## Attendees
+- Atia Rahman Orthi | AT
+- Fariha Rahman | FR
+- Tanzila Akter | TA
+- Sajia Bintea Jahangir | SJ
+
+
+## Meeting Length
+15 minutes
+
+## Daily Task Progress
+### 1. Atia Rahman (AT)
+- Created Order controller.
+- Added necessary functionality to use that controller.
+- No problems encountered till now.
+
+

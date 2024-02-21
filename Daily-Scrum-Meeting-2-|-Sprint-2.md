@@ -19,4 +19,9 @@ Daily
 - Added necessary functionality to use that controller.
 - No problems encountered till now.
 
+### 1. Tanzila Akter
+- Completed the payment model rest of the code.
+- Created payment controller.
+- No problems encountered till now.
+
 

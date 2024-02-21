@@ -1,4 +1,4 @@
-# Date/Location: 21th February 2024, JU CSE dept
+# Date/Location: 21th February 2024, Google Meet
 
 ## Frequency
 Daily

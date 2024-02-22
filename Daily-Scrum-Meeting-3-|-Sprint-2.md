@@ -19,4 +19,9 @@ Daily
 - JSDoc is needed to be added. Will add tommorrow.
 - No problems encountered till now.
 
+### 1. Tanzila Akter (TA)
+- Created payment route.
+- Create an POST request in payment route.
+- No problems encountered till now.
+
 

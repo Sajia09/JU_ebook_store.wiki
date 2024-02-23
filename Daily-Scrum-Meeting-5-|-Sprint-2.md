@@ -20,5 +20,11 @@ Daily
 - Will start working on the integration testing.
 - No problem encountered.
 
+### 1. Tanzila Akter (TA)
+- Complete the rest of the code of payment component.
+- Added JS doc to the model of payment.
+- Will start working on the integration testing.
+- No problem encountered.
+
 
 

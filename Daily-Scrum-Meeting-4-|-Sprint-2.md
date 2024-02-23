@@ -18,5 +18,10 @@ Daily
 - Created payment component.
 - Add a form in payment component.
 - No problems encountered till now.
+### 2. Atia Rahman Orthi (AT)
+- Still working on the track order component file.
+- Facing problem to implement the component file.
+- Will resolve all the issues.
+
 
 

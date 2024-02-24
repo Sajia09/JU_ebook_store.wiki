@@ -24,3 +24,8 @@ Daily
 - Created payment model .
 - No problems encountered till now.
 
+### 3. Fariha Rahman (FR)
+- Pulled from development branch.
+- Solve merge conflict .
+- No problems encountered till now.
+

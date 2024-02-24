@@ -20,11 +20,14 @@ Daily
 - Will start working on the integration testing.
 - No problem encountered.
 
-### 1. Tanzila Akter (TA)
+### 2. Tanzila Akter (TA)
 - Complete the rest of the code of payment component.
 - Added JS doc to the model of payment.
 - Will start working on the integration testing.
 - No problem encountered.
 
-
+### 3. Fariha Rahman (FR)
+- Added post request to the routes file.
+- Facing problem to adjust controller file with route file.
+- Trying to solve the problem.
 

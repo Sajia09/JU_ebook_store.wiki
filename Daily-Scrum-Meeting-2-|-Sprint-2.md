@@ -24,4 +24,8 @@ Daily
 - Created payment controller.
 - No problems encountered till now.
 
+### 3. Fariha Rahman(FR)
+- Created cartBookModel.
+- Added necessary code to the model.
+- No problems encountered till now.
 

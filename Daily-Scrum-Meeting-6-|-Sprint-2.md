@@ -1,4 +1,4 @@
-# Date/Location: 24th February 2024, JU CSE dept
+# Date/Location: 24th February 2024, Google Meet
 
 ## Frequency
 Daily
@@ -18,5 +18,10 @@ Daily
 - Created integration file for payment integration testing.
 - Added jsdoc in integration file.
 - No problems encountered till now.
+### 2. Atia Rahman (AT)
+- Created integration file for track order integration testing.
+- Added jsdoc to the order model file
+- Facing problem in integration testing to get the order id.
+- Will try to resolve this issue.
 
 

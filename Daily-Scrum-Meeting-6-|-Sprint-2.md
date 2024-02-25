@@ -18,7 +18,7 @@ Daily
 - Created integration file for payment integration testing.
 - Added jsdoc in integration file.
 - Occurred integration testing error.
--Try to solve the error.
+- Try to solve the error.
 ### 2. Atia Rahman (AT)
 - Created integration file for track order integration testing.
 - Added jsdoc to the order model file

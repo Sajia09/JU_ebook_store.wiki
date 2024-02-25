@@ -17,7 +17,8 @@ Daily
 ### 1. Tanzila Akter (TA)
 - Created integration file for payment integration testing.
 - Added jsdoc in integration file.
-- No problems encountered till now.
+- Occurred integration testing error.
+-Try to solve the error.
 ### 2. Atia Rahman (AT)
 - Created integration file for track order integration testing.
 - Added jsdoc to the order model file

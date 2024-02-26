@@ -29,3 +29,9 @@ Daily
 - Added js doc to cartBookModel and necessary code to cart controller.
 - No problems encountered till now.
 
+4. Sajia Bintea Jahangir(SJ)
+- merged pull request in development branch.
+- reveiwed pull request
+- created puchaseBook routes
+- Solve merge conflict .
+- No problems encountered till now.

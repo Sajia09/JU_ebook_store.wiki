@@ -31,3 +31,10 @@ Daily
 - Facing problem to adjust controller file with route file.
 - Trying to solve the problem.
 
+### 4. Sajia Bintea Jahangir(SJ)
+- merged pull request in development branch.
+- reveiwed pull request
+- Solve merge conflict .
+- Completed purchaseBook functionality
+- No problems encountered till now.
+

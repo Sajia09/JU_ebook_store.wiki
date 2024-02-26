@@ -29,3 +29,9 @@ Daily
 - Added necessary code to the model.
 - No problems encountered till now.
 
+4. Sajia Bintea Jahangir(SJ)
+- merged pull request in development branch.
+- reveiwed pull request
+- Solve merge conflict .
+- Created purchaseBook controller
+- No problems encountered till now.

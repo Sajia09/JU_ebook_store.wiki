@@ -20,3 +20,10 @@ Daily
 - Successfully Continuous Integration implemented with github actions.
 - No problems encountered till now.
 
+### 1. Tanzila Akter (TA)
+- Update documentation of payment route.
+- pulled from development branch
+- Successfully passed integration testing.
+- Successfully Continuous Integration implemented with GitHub actions.
+- No problems encountered till now.
+

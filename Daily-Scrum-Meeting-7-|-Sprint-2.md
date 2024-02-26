@@ -21,8 +21,8 @@ Daily
 - No problems encountered till now.
 
 ### 1. Tanzila Akter (TA)
+- pulled from development branch.
 - Update documentation of payment route.
-- pulled from development branch
 - Successfully passed integration testing.
 - Successfully Continuous Integration implemented with GitHub actions.
 - No problems encountered till now.

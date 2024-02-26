@@ -29,3 +29,9 @@ Daily
 - Solve merge conflict .
 - No problems encountered till now.
 
+### 4. Sajia Bintea Jahangir(SJ)
+- merged pull request in development branch.
+- reveiwed pull request
+- Solve merge conflict .
+- No problems encountered till now.
+

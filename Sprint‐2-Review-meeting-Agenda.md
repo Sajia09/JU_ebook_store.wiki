@@ -1,5 +1,4 @@
 Sprint-2 Review meeting Agenda 
-
 Date/Location: 29 February 2024 at 9pm in a Zoom meeting.
 
 Information Updates/Reminders
@@ -16,6 +15,7 @@ General Items
 =============
 
 •	Sprint-2 GitHub commit.
+
 •	Continuous Integration result.
 
  
